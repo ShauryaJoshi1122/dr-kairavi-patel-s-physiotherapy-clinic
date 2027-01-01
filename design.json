@@ -1,0 +1,43 @@
+{
+  "niche": "physiotherapy",
+  "tone": "professional, trustworthy, healing",
+  "tagline": "Restore mobility, reclaim your life",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#6B7280",
+  "accent_hex": "#EF4444",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initial": "KP",
+  "services": [
+    {
+      "name": "Manual Therapy",
+      "short": "Hands-on techniques to reduce pain and improve joint mobility",
+      "benefit": "Reduced stiffness and faster pain relief"
+    },
+    {
+      "name": "Sports Rehabilitation",
+      "short": "Targeted recovery programs for athletes and active individuals",
+      "benefit": "Safe return to sport and peak performance"
+    },
+    {
+      "name": "Post-Surgical Physiotherapy",
+      "short": "Structured rehabilitation protocols after surgical procedures",
+      "benefit": "Optimized recovery and restored function"
+    },
+    {
+      "name": "Ergonomic Assessment",
+      "short": "Workplace and posture evaluations to prevent repetitive strain",
+      "benefit": "Reduced chronic pain and improved work comfort"
+    },
+    {
+      "name": "Neurological Rehabilitation",
+      "short": "Specialized treatment for stroke, Parkinson's, and nerve-related conditions",
+      "benefit": "Improved motor control and independence"
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}

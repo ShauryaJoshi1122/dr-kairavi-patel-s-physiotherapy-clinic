@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews & Gallery | Dr. Kairavi Patel's Physiotherapy Clinic</title>
+  <meta name="description" content="Patient reviews and treatment gallery for Dr. Kairavi Patel's Physiotherapy Clinic. 4.9 rating from 97 reviews. See real client experiences and treatment outcomes.">
+  
+  <!-- Open Graph meta tags -->
+  <meta property="og:title" content="Reviews & Gallery | Dr. Kairavi Patel's Physiotherapy Clinic">
+  <meta property="og:description" content="Patient reviews and treatment gallery for Dr. Kairavi Patel's Physiotherapy Clinic. 4.9 rating from 97 reviews.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#1F2937',
+          secondary: '#6B7280',
+          accent: '#EF4444',
+          surface: '#F8FAFC',
+          ink: '#0F172A',
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-primary text-lg font-heading font-medium">Dr. Kairavi Patel's Physiotherapy Clinic</span>
+      </div>
+      
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-secondary hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-secondary hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-secondary hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-accent font-medium">Reviews</a>
+        <a href="contact.html" class="text-secondary hover:text-primary transition-colors">Contact</a>
+      </nav>
+      
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:094286 07582" class="inline-flex items-center gap-2 px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-accent transition-colors">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.923s-1.444-1.069-2-2.182a19.79 19.79 0 0 0-3.338-3.337 9.858 9.858 0 0 0-2.827-2.253C11.539 7.303 9.589 7 8 7a4.958 4.958 0 0 0-3.313.648A9.863 9.863 0 0 0 2 16.923a19.79 19.79 0 0 0 3.338 3.337 9.855 9.855 0 0 0 2.828 2.253c1.519-1.297 3.469-2.367 5.388-3.35a8.06 8.06 0 0 1 1.828-.068 9.885 9.885 0 0 1 2.76 2.188z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 border border-secondary text-secondary text-sm font-medium rounded-full hover:bg-primary hover:text-white transition-colors">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 3h14l2 6h-6l-2-6zm7 4h2v14h-2V7zm-5 4h2v10H2v-6zm4-9.188a1 1 0 0 1 1.707.707l3 3a1 1 0 0 1 0 1.414l-3 3a1 1 0 1 1-1.707-1.707l-3.708 3.708c-.28.28-.339.68-.097.95a.5.5 0 0 1 .343.837l1.344.672c.186.095.427.15.657.15s.471-.055.657-.15l1.344-.672a.5.5 0 0 1 .343.837c.058.27.014.668-.097.95l-3 3a1 1 0 1 1-1.707-1.707l3.708-3.708c.27-.28.224-.68.098-.95a.5.5 0 0 1 .343-.837l-1.344-.672c-.186-.095-.427-.15-.657-.15s-.471.055-.657.15l-1.344.672a.5.5 0 0 1-.343-.837c-.058-.27-.014-.668.098-.95l3-3a1 1 0 1 1 1.707-1.707l-3.708 3.708z"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+    
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" class="md:hidden p-2" aria-controls="mobileMenu" aria-expanded="false">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 12l2.286 6.857L21 7l-5.286-5.143L3 12z"/>
+        <path d="M3 6l2.286 6.857L21 17l-5.286-5.143L3 6z"/>
+      </svg>
+    </button>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 hidden bg-white/95 backdrop-blur-sm transform translate-x-full transition-transform duration-300 ease-out" aria-hidden="true">
+    <div class="flex flex-col h-full p-6 pt-20 gap-4">
+      <a href="index.html" class="text-primary text-xl font-heading font-medium">Home</a>
+      <a href="about.html" class="text-secondary hover:text-primary transition-colors">About</a>
+      <a href="services.html" class="text-secondary hover:text-primary transition-colors">Services</a>
+      <a href="reviews.html" class="text-accent font-medium">Reviews</a>
+      <a href="contact.html" class="text-secondary hover:text-primary transition-colors">Contact</a>
+      <div class="mt-auto flex flex-col gap-3">
+        <a href="tel:094286 07582" class="inline-flex items-center gap-2 px-4 py-2 bg-primary text-white text-sm rounded-full">Call Now</a>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 border border-secondary text-secondary rounded-full hover:bg-primary hover:text-white transition-colors">Book Visit</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= MAIN CONTENT ========================= -->
+  <main class="pt-24 md:pt-32 pb-24">
+    
+    <!-- ========================= RATING & TRUST BANNER ========================= -->
+    <section class="max-w-7xl mx-auto px-6 mb-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
+        <!-- Rating Summary -->
+        <div>
+          <div class="text-3xl font-heading font-bold text-primary">4.9</div>
+          <div class="text-sm text-secondary mt-1">★★★★★</div>
+          <div class="text-sm text-secondary mt-1">97 Reviews</div>
+        </div>
+        <!-- Trust Text -->
+        <div>
+          <p class="text-sm text-secondary mb-2">Trusted by patients across Rajkot for exceptional physiotherapy care.</p>
+          <p class="text-xs text-secondary">Verified quality · Proven results · Patient-first approach</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= FEATURED CLIENT HIGHLIGHTS ========================= -->
+    <section class="max-w-7xl mx-auto px-6 mb-12">
+      <h2 class="text-2xl font-heading font-bold text-primary mb-6">Client Highlights</h2>
+      <div="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Card 1 -->
+        <div class="bg-white rounded-2xl p-5 shadow-slate-900/5 border border-slate-200/50 hover:shadow-lg transition-shadow">
+          <div class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-accent mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 6L9 17l-5-5"/>
+            </svg>
+            <div>
+              <p class="font-medium text-primary">Post-Surgical Recovery</p>
+              <p class="text-sm text-secondary">Structured rehabilitation protocols help patients regain mobility after surgery.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="bg-white rounded-2xl p-5 shadow-slate-900/5 border border-slate-200/50 hover:shadow-lg transition-shadow">
+          <div class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-accent mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 6L9 17l-5-5"/>
+            </svg>
+            <div>
+              <p class="font-medium text-primary">Sports Rehabilitation</p>
+              <p class="text-sm text-secondary">Targeted recovery programs for athletes and active individuals to return to peak performance.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="bg-white rounded-2xl p-5 shadow-slate-900/5 border border-slate-200/50 hover:shadow-lg transition-shadow">
+          <div class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-accent mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 6L9 17l-5-5"/>
+            </svg>
+            <div>
+              <p class="font-medium text-primary">Ergonomic Assessment</p>
+              <p class="text-sm text-secondary">Workplace evaluations to prevent repetitive strain and improve work comfort.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 (if needed) -->
+        <div class="bg-white rounded-2xl p-5 shadow-slate-900/5 border border-slate-200/50 hover:shadow-lg transition-shadow">
+          <div class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-accent mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 6L9 17l-5-5"/>
+            </svg>
+            <div>
+              <p class="font-medium text-primary">Manual Therapy</p>
+              <p class="text-sm text-secondary">Hands-on techniques to reduce pain and improve joint mobility.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= GALLERY SHOWCASE ========================= -->
+    <section class="max-w-7xl mx-auto px-6 mb-12">
+      <h2 class="text-2xl font-heading font-bold text-primary mb-6">Treatment Gallery</h2>
+      <p class="text-sm text-secondary mb-8">Visual documentation of treatment approaches and patient progress.</p>
+      
+      <div class="grid grid-cols-2 gap-4">
+        <!-- Gallery Item 1 - Placeholder with gradient -->
+        <article class="aspect-[4/3] rounded-2xl overflow-hidden bg-secondary/10 hover:shadow-lg transition-shadow cursor-pointer">
+          <div class="aspect-[4/3] w-full rounded-t-2xl bg-gradient-to-br from-secondary/20 to-surface">
+            <svg class="w-full h-full opacity-20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 10 5 21"/>
+            </svg>
+          </div>
+          <div class="p-4 text-center">
+            <p class="text-sm font-medium">Manual Therapy Session</p>
+            <p class="text-xs text-secondary mt-1">Hands-on treatment techniques</p>
+          </div>
+        </article>
+        
+        <!-- Gallery Item 2 - Placeholder with gradient -->
+        <article class="aspect-[4/3] rounded-2xl overflow-hidden bg-secondary/10 hover:shadow-lg transition-shadow cursor-pointer">
+          <div class="aspect-[4/3] w-full rounded-t-2xl bg-gradient-to-br from-secondary/20 to-surface">
+            <svg class="w-full h-full opacity-20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 10 5 21"/>
+            </svg>
+          </div>
+          <div class="p-4 text-center">
+            <p class="text-sm font-medium">Sports Rehab Exercise</p>
+            <p class="text-xs text-secondary mt-1">Targeted recovery programs</p>
+          </div>
+        </article>
+        
+        <!-- Gallery Item 3 - Placeholder with gradient -->
+        <article class="aspect-[4/3] rounded-2xl overflow-hidden bg-secondary/10 hover:shadow-lg transition-shadow cursor-pointer">
+          <div class="aspect-[4/3] w-full rounded-t-2xl bg-gradient-to-br from-secondary/20 to-surface">
+            <svg class="w-full h-full opacity-20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 10 5 21"/>
+            </svg>
+          </div>
+          <div class="p-4 text-center">
+            <p class="text-sm font-medium">Post-Surgical Rehab</p>
+            <p class="text-xs text-secondary mt-1">Structured recovery protocols</p>
+          </div>
+        </article>
+        
+        <!-- Gallery Item 4 - Placeholder with gradient -->
+        <article class="aspect-[4/3] rounded-2xl overflow-hidden bg-secondary/10 hover:shadow-lg transition-shadow cursor-pointer">
+          <div class="aspect-[4/3] w-full rounded-t-2xl bg-gradient-to-br from-secondary/20 to-surface">
+            <svg class="w-full h-full opacity-20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 10 5 21"/>
+            </svg>
+          </div>
+          <div class="p-4 text-center">
+            <p class="text-sm font-medium">Ergonomic Assessment</p>
+            <p class="text-xs text-secondary mt-1">Workplace evaluation</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================= CTA SECTION ========================= -->
+    <section class="max-w-7xl mx-auto px-6 mb-12">
+      <div class="bg-white rounded-2xl p-8 md:p-12 shadow-lg shadow-slate-900/5 border border-slate-200/50">
+        <h2 class="text-2xl font-heading font-bold text-primary mb-4">Ready to Reclaim Your Mobility?</h2>
+        <p class="text-secondary mb-6 max-w-prose">Book a consultation with Dr. Kairavi Patel and start your personalized recovery journey today.</p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="tel:094286 07582" class="flex-1 flex items-center justify-center gap-2 px-5 py-3 bg-primary text-white text-lg font-medium rounded-full hover:bg-accent transition-colors">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.923s-1.444-1.069-2-2.182a19.79 19.79 0 0 0-3.338-3.337 9.858 9.858 0 0 0-2.827-2.253C11.539 7.303 9.589 7 8 7a4.958 4.958 0 0 0-3.313.648A9.863 9.863 0 0 0 2 16.923a19.79 19.79 0 0 0 3.338 3.337 9.855 9.855 0 0 0 2.828 2.253c1.519-1.297 3.469-2.367 5.388-3.35a8.06 8.06 0 0 1 1.828-.068 9.885 9.885 0 0 1 2.76 2.188z"/>
+            </svg>
+            Call: 094286 07582
+          </a>
+          <a href="contact.html" class="flex-1 flex items-center justify-center gap-2 px-5 py-3 border border-primary text-primary text-lg font-medium rounded-full hover:bg-primary hover:text-white transition-colors">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 3h14l2 6h-6l-2-6zm7 4h2v14h-2V7zm-5 4h2v10H2v-6zm4-9.188a1 1 0 0 1 1.707.707l3 3a1 1 0 0 1 0 1.414l-3 3a1 1 0 1 1-1.707-1.707l-3.708 3.708c-.28.28-.339.68-.097.95a.5.5 0 0 1 .343.837l1.344.672c.186.095.427.15.657.15s.471-.055.657-.15l1.344-.672a.5.5 0 0 1 .343.837c.058.27.014.668-.097.95l-3 3a1 1 0 1 1-1.707-1.707l3.708-3.708c.27-.28.224-.68.098-.95a.5.5 0 0 1 .343-.837l-1.344-.672a.5.5 0 0 1-.343-.837c-.058-.27-.014-.668.098-.95l3-3a1 1 0 1 1 1.707-1.707l-3.708 3.708z"/>
+            </svg>
+            Book Visit
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-primary text-white border-t border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+        <!-- Brand & About -->
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <svg class="w-6 h-6 text-secondary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span class="text-lg font-heading font-medium">Dr. Kairavi Patel's Physiotherapy Clinic</span>
+          </div>
+          <p class="text-secondary/70 text-sm">Restoring mobility and helping patients reclaim their lives through expert physiotherapy care.</p>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h3 class="font-heading font-semibold text-white mb-4">Quick Links</h3>
+          <nav>
+            <a href="index.html" class="text-secondary/70 hover:text-white transition-colors text-sm block">Home</a>
+            <a href="about.html" class="text-secondary/70 hover:text-white transition-colors text-sm block">About</a>
+            <a href="services.html" class="text-secondary/70 hover:text-white transition-colors text-sm block">Services</a>
+            <a href="reviews.html" class="text-secondary/70 hover:text-white transition-colors text-sm block">Reviews</a>
+            <a href="contact.html" class="text-secondary/70 hover:text-white transition-colors text-sm block">Contact</a>
+          </nav>
+        </div>
+      </div>
+      
+      <!-- Address & Contact -->
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4 pt-8 border-t border-slate-200/10">
+        <div>
+          <p class="text-secondary/50 text-xs uppercase tracking-wider mb-1">Address</p>
+          <p class="text-white/70 text-sm line-clamp-3">5th floor, Natraj Complex, Nirmala Main Road, near Hanuman Madhi Chowk, Mangal Park, Nagrik Bank Society, Gulab Nagar, Rajkot, Gujarat 360007</p>
+        </div>
+        <div>
+          <p class="text-secondary/50 text-xs uppercase tracking-wider mb-1">Phone</p>
+          <p class="text-white/70 text-sm">094286 07582</p>
+        </div>
+        <div>
+          <p class="text-secondary/50 text-xs uppercase tracking-wider mb-1">Hours</p>
+          <p class="text-white/70 text-sm">Mon - Sat: By Appointment</p>
+        </div>
+        <div>
+          <p class="text-secondary/50 text-xs uppercase tracking-wider mb-1">Rating</p>
+          <p class="text-white/70 text-sm">4.9 ★ (97 reviews)</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Copyright -->
+    <div class="pt-6 pb-4 border-t border-slate-200/10 text-center text-secondary/50 text-xs">
+      <p>&copy; 2024 Dr. Kairavi Patel's Physiotherapy Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+        mobileMenuBtn.setAttribute('aria-expanded', !isExpanded);
+        mobileMenu.hidden = !hidden;
+        // Toggle slide-down class
+        if (!mobileMenu.hidden) {
+          mobileMenu.classList.remove('translate-x-full');
+          mobileMenu.classList.add('translate-x-0');
+        } else {
+          mobileMenu.classList.add('translate-x-full');
+          mobileMenu.classList.remove('translate-x-0');
+        }
+      });
+    }
+    
+    // Close mobile menu on link click
+    const mobileLinks = mobileMenu?.querySelectorAll('a');
+    if (mobileLinks) {
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('translate-x-full');
+          mobileMenu.classList.remove('translate-x-0');
+          if (mobileMenuBtn) {
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      });
+    }
+  </script>
+  
+  <script>
+    // IntersectionObserver for scroll reveal
+    const revealElements = document.querySelectorAll('.reveal');
+    
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    });
+    
+    revealElements.forEach(el => {
+      // Only apply if not already visible in viewport
+      if (!el.getBoundingClientRect().top < window.innerHeight && !el.getBoundingClientRect().bottom > 0) {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        revealObserver.observe(el);
+      }
+    });
+  </script>
+  
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919428607582" class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-12 h-12 bg-green-500 text-white rounded-full shadow-lg shadow-slate-900/5 hover:bg-green-600 transition-colors" aria-label="WhatsApp us" target="_blank" rel="noopener">
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.127 5.358l-6.657 1.363 1.399 6.835L3.795 15.09l-1.691 2.052L.067 22.87l6.568 1.035L5.54 19.5l1.893-6.768L10.84 2l6.668 1.366L17.127 5.358zM12 3v11l5.35-1.298L12 3z"/>
+    </svg>
+  </a>
+
+</body>
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Dr. Kairavi Patel's Physiotherapy Clinic</title>
+  <meta name="description" content="Contact Dr. Kairavi Patel's Physiotherapy Clinic. Book an appointment, view services, and find us at 5th floor, Natraj Complex, Rajkot. Call 094286 07582 or WhatsApp 919428607582.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact & Booking | Dr. Kairavi Patel's Physiotherapy Clinic">
+  <meta property="og:description" content="Contact Dr. Kairavi Patel's Physiotherapy Clinic. Book an appointment, view services, and find us at 5th floor, Natraj Complex, Rajkot. Call 094286 07582 or WhatsApp 919428607582.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/contact.html">
+  <meta property="og:image" content="https://example.com/logo.svg">
+  <meta property="og:locale" content="en_IN">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Tailwind CDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: "#1F2937",
+          secondary: "#6B7280",
+          accent: "#EF4444",
+          surface: "#F8FAFC",
+          ink: "#0F172A"
+        },
+        fontFamily: {
+          heading: ["Outfit", "sans-serif"],
+          sans: ["Plus Jakarta Sans", "sans-serif"]
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-slate-50 text-slate-900 font-sans">
+
+  <!-- ========================== STICKY HEADER ========================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Brand Icon -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#1F2937"/>
+          <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Outfit, sans-serif" font-size="16" font-weight="600" fill="#EF4444">KP</text>
+        </svg>
+        <span class="text-slate-900 font-semibold text-lg tracking-tight">Dr. Kairavi Patel's Physiotherapy Clinic</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">Home</a>
+        <a href="about.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">About</a>
+        <a href="services.html" class="relative relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">Services</a>
+        <a href="reviews.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">Reviews</a>
+        <a href="contact.html" class="relative inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-primary/20 text-primary hover:bg-primary/10 transition-colors text-sm font-medium">
+          Contact
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M5.5 3.5L8.5 6.5M8.5 3.5L5.5 6.5" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:094286 07582" class="relative flex items-center gap-2 rounded-full border border-accent px-4 py-2 text-accent hover:bg-accent/10 transition-colors text-sm font-medium">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.14L8.09 9.91a16.53 16.53 0 0 0 6.65 6.65l1.26-1.26a2 2 0 0 1 2.11-.08 19.79 19.79 0 0 1-3.06-8.63zM11 5.5a1 1 0 0 1 1.73 1l.76 1.76a1 1 0 0 1-1.42 1.42l-1.06-.88a1 1 0 0 1-1.42-1.42l-.75.76a1 1 0 0 1-1-1.73V5.5a1 1 0 0 1 2-1z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center gap-2 rounded-full border border-secondary px-4 py-2 text-secondary hover:bg-secondary/10 transition-colors text-sm font-medium">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M23 5l-1.43-1.43a5.97 5.97 0 0 0-8.49-8.49l-1.44 1.44H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2.31l1.42 1.42a5.97 5.97 0 0 0 8.49 8.49l1.43-1.43a2 2 0 0 0 0-3.86zM13 13a1 1 0 0 1 0 2h-2a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================== MOBILE DRAWER ========================== -->
+  <div class="fixed inset-0 z-40 hidden bg-white/95 transition-opacity" id="mobileDrawer" aria-hidden="true">
+    <div class="flex flex-col h-full p-6 pt-20 gap-4">
+      <a href="index.html" class="text-primary text-xl font-semibold hover:text-accent transition-colors">Home</a>
+      <a href="about.html" class="text-slate-600 hover:text-primary transition-colors">About</a>
+      <a href="services.html" class="text-slate-600 hover:text-primary transition-colors">Services</a>
+      <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors">Reviews</a>
+      <a href="contact.html" class="text-primary font-semibold">Contact</a>
+      <div class="mt-8">
+        <a href="tel:094286 07582" class="relative flex items-center gap-2 rounded-full border border-accent px-4 py-2 text-accent hover:bg-accent/10 transition-colors text-sm font-medium">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.14L8.09 9.91a16.53 16.53 0 0 0 6.65 6.65l1.26-1.26a2 2 0 0 1 2.11-.08 19.79 19.79 0 0 1-3.06-8.63zM11 5.5a1 1 0 0 1 1.73 1l.76 1.76a1 1 0 0 1-1.42 1.42l-1.06-.88a1 1 0 0 1-1.42-1.42l-.75.76a1 1 0 0 1-1-1.73V5.5a1 1 0 0 1 2-1z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="https://wa.me/919428607582" class="relative inline-flex items-center gap-2 rounded-full border border-accent px-4 py-2 text-accent hover:bg-accent/10 transition-colors text-sm font-medium">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M2.01 2.93a2 2 0 0 1 1.41 2.73l2.14-1.08 1.19 2.88.01.01.04-.03.03-.04-1.19-2.88 1.08-2.14a2 2 0 0 1 2.73-1.41l-1.95 3.26-3.26-1.95a2 2 0 0 1-1.41-2.73l-1.41 1.41L2.01 2.93zM5.09 5.91a2 2 0 0 1 2.83 0l1.26 1.26a2 2 0 0 1 0 2.83l-1.26 1.26a2 2 0 0 1-2.83 0l-1.26-1.26a2 2 0 0 1 0-2.83l1.26-1.26a2 2 0 0 1 2.83 0zm7.86 9.16a2 2 0 0 1 2.83 0l1.26 1.26a2 2 0 0 1 0 2.83l-1.26 1.26a2 2 0 0 1-2.83 0l-1.26-1.26a2 2 0 0 1 0-2.83l1.26-1.26a2 2 0 0 1 2.83 0zm7.86-9.16a2 2 0 0 1 2.83 0l1.26 1.26a2 2 0 0 1 0 2.83l-1.26 1.26a2 2 0 0 1-2.83 0l-1.26-1.26a2 2 0 0 1 0-2.83l1.26-1.26a2 2 0 0 1 2.83 0zM12 3a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V4a1 1 0 0 1 1-1zm0 6.33a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zm0 6.33a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================== HERO SECTION ========================== -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 leading-tight">
+            Get in Touch
+          </h1>
+          <p class="mt-4 text-slate-600 leading-relaxed">
+            Have questions or ready to book your session? We're here to help you reclaim your mobility.
+          </p>
+          <div class="mt-8 space-y-3">
+            <a href="tel:094286 07582" class="relative inline-flex items-center gap-2 rounded-full border border-accent px-5 py-3 text-accent hover:bg-accent/10 transition-colors text-sm font-medium">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.14L8.09 9.91a16.53 16.53 0 0 0 6.65 6.65l1.26-1.26a2 2 0 0 1 2.11-.08 19.79 19.79 0 0 1-3.06-8.63zM11 5.5a1 1 0 0 1 1.73 1l.76 1.76a1 1 0 0 1-1.42 1.42l-1.06-.88a1 1 0 0 1-1.42-1.42l-.75.76a1 1 0 0 1-1-1.73V5.5a1 1 0 0 1 2-1z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Call Now: 094286 07582
+            </a>
+            <a href="https://wa.me/919428607582" class="relative inline-flex items-center gap-2 rounded-full border border-accent px-5 py-3 text-accent hover:bg-accent/10 transition-colors text-sm font-medium">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M2.01 2.93a2 2 0 0 1 1.41 2.73l2.14-1.08 1.19 2.88.01.01.04-.03.03-.04-1.19-2.88 1.08-2.14a2 2 0 0 1 2.73-1.41l-1.95 3.26-3.26-1.95a2 2 0 0 1-1.41-2.73l-1.41 1.41L2.01 2.93zM5.09 5.91a2 2 0 0 1 2.83 0l1.26 1.26a2 2 0 0 1 0 2.83l-1.26 1.26a2 2 0 0 1-2.83 0l-1.26-1.26a2 2 0 0 1 0-2.83l1.26-1.26a2 2 0 0 1 2.83 0zm7.86 9.16a2 2 0 0 1 2.83 0l1.26 1.26a2 2 0 0 1 0 2.83l-1.26 1.26a2 2 0 0 1-2.83 0l-1.26-1.26a2 2 0 0 1 0-2.83l1.26-1.26a2 2 0 0 1 2.83 0zm7.86-9.16a2 2 0 0 1 2.83 0l1.26 1.26a2 2 0 0 1 0 2.83l-1.26 1.26a2 2 0 0 1-2.83 0l-1.26-1.26a2 2 0 0 1 0-2.83l1.26-1.26a2 2 0 0 1 2.83 0zM12 3a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V4a1 1 0 0 1 1-1zm0 6.33a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V4a1 1 0 0 1 1-1zm0 6.33a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              WhatsApp: 919428607582
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Card -->
+        <div class="bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 border border-slate-200/50">
+          <h2 class="text-xl font-semibold text-slate-900 mb-4">Contact Information</h2>
+          <address class="space-y-3 text-slate-600 text-sm">
+            <p><strong>Address:</strong> 5th floor, Natraj Complex, Nirmala Main Road, near Hanuman Madhi Chowk, Mangal Park, Nagrik Bank Society, Gulab Nagar, Rajkot, Gujarat 360007</p>
+            <p><strong>Phone:</strong> 094286 07582</p>
+            <p><strong>Hours:</strong> Mon - Sat: By Appointment / Call for Hours</p>
+          </address>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== MAP SECTION ========================== -->
+  <section class="pb-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="rounded-2xl overflow-hidden shadow-lg shadow-slate-900/5 border border-slate-200/50">
+        <!-- Google Maps Embed -->
+        <iframe
+          class="w-full h-[450] sm:h-[550]"
+          src="https://maps.google.com/maps?q=Dr.%20Kairavi%20Patel%27s%20Physiotherapy%20Clinic%205th%20floor%2C%20Natraj%20Complex%2C%20Nirmala%20Main%20Road%2C%20near%20Hanuman%20Madhi%20Chowk%2C%20Mangal%20Park%2C%20Nagrik%20Bank%20Society%2C%20Gulab%20Nagar%2C%20Rajkot%2C%20Gujarat%20360007&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <!-- Open in Google Maps Link -->
+        <div class="p-6 text-center">
+          <a href="https://www.google.com/maps/dir//Dr.+Kairavi+Patel%27s+Physiotherapy+Clinic+5th+floor%2C+Natraj+Complex%2C+Nirmala+Main+Road%2C+near+Hanuman+Madhi+Chowk%2C+Mangal+Park%2C+Nagrik+Bank+Society%2C+Gulab+Nagar%2C+Rajkot%2C+Gujarat+360007" class="relative inline-flex items-center gap-2 rounded-full border border-accent px-6 py-3 text-accent hover:bg-accent/10 transition-colors text-sm font-medium">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M2 12l2.56-1.45a2 2 0 0 1 1.74 2.93l-2.39 2.28a2 2 0 0 1-1.06 1.76l2.4 2.35a2 2 0 0 1-1.73 2.93L2 24V12z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== BOOKING FORM SECTION ========================== -->
+  <section class="pb-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="rounded-2xl p-8 md:p-10 bg-white shadow-lg shadow-slate-900/5 border border-slate-200/50">
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900 mb-6">Book Your Session</h2>
+        <p class="text-slate-600 leading-relaxed mb-8 max-w-2xl">Schedule an appointment with Dr. Kairavi Patel's clinic. Select your preferred service, date, and time below.</p>
+
+        <form id="bookingForm" novalidate>
+          <div grid grid-cols-1 gap-4 md:grid-cols-2>
+            <div>
+              <label for="fullName" class="block text-sm font-medium text-slate-600 mb-2">Full Name</label>
+              <input type="text" id="fullName" name="fullName" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-medium text-slate-600 mb-2">Phone Number</label>
+              <input type="tel" id="phone" name="phone" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <label for="service" class="block text-sm font-medium text-slate-600 mb-2">Service</label>
+            <select id="service" name="service" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors appearance-none bg-white">
+              <option value="" disabled selected>Select a service</option>
+              <option value="Manual Therapy">Manual Therapy</option>
+              <option value="Sports Rehabilitation">Sports Rehabilitation</option>
+              <option value="Post-Surgical Physiotherapy">Post-Surgical Physiotherapy</option>
+              <option value="Ergonomic Assessment">Ergonomic Assessment</option>
+              <option value="Neurological Rehabilitation">Neurological Rehabilitation</option>
+            </select>
+          </div>
+
+          <div class="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
+            <div>
+              <label for="preferredDate" class="block text-sm font-medium text-slate-600 mb-2">Preferred Date</label>
+              <input type="date" id="preferredDate" name="preferredDate" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+            </div>
+            <div>
+              <label for="preferredTime" class="block text-sm font-medium text-slate-600 mb-2">Preferred Time</label>
+              <input type="time" id="preferredTime" name="preferredTime" required class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+            </div>
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-medium text-slate-600 mb-2">Message (Optional)</label>
+            <textarea id="message" name="message" rows="3" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors resize-none"></textarea>
+          </div>
+
+          <button type="submit" class="mt-8 w-full rounded-xl bg-primary py-3 px-4 text-white font-medium text-sm hover:bg-primary/90 transition-colors">
+            Submit Request
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== MICRO-INTERACTIONS & WHATSAPP BUTTON ========================== -->
+  <script>
+    // Mobile menu toggle
+    const hamburger = document.querySelector('[aria-toggle="mobileDrawer"]');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const body = document.body;
+
+    if (hamburger && mobileDrawer) {
+      hamburger.addEventListener('click', () => {
+        const isOpen = mobileDrawer.getAttribute('aria-hidden') === 'false';
+        mobileDrawer.setAttribute('aria-hidden', isOpen ? 'true' : 'false');
+        body.classList.toggle('overflow-hidden', isOpen);
+      });
+    }
+
+    // Close mobile drawer on link click
+    mobileDrawer.addEventListener('click', (e) => {
+      if (e.target.tagName === 'A' || e.target.closest('a')) {
+        mobileDrawer.setAttribute('aria-hidden', 'true');
+        body.classList.remove('overflow-hidden');
+      }
+    });
+
+    // IntersectionObserver scroll reveal
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      },
+      {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      }
+    );
+
+    document.querySelectorAll('.reveal').forEach((el) => {
+      el.style.opacity = '1';
+      el.style.transform = 'translateY(0)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      revealObserver.observe(el);
+    });
+
+    // Floating WhatsApp button
+    const waUrl = 'https://wa.me/919428607582';
+    const waButton = document.createElement('a');
+    waButton.href = waUrl;
+    waButton.innerHTML = `
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M2.01 2.93a2 2 0 0 1 1.41 2.73l2.14-1.08 1.19 2.88.01.01.04-.03.03-.04-1.19-2.88 1.08-2.14a2 2 0 0 1 2.73-1.41l-1.95 3.26-3.26-1.95a2 2 0 0 1-1.41-2.73l-1.41 1.41L2.01 2.93zM5.09 5.91a2 2 0 0 1 2.83 0l1.26 1.26a2 2 0 0 1 0 2.83l-1.26 1.26a2 2 0 0 1-2.83 0l-1.26-1.26a2 2 0 0 1 0-2.83l1.26-1.26a2 2 0 0 1 2.83 0zm7.86 9.16a2 2 0 0 1 2.83 0l1.26 1.26a2 2 0 0 1 0 2.83l-1.26 1.26a2 2 0 0 1-2.83 0l-1.26-1.26a2 2 0 0 1 0-2.83l1.26-1.26a2 2 0 0 1 2.83 0zm7.86-9.16a2 2 0 0 1 2.83 0l1.26 1.26a2 2 0 0 1 0 2.83l-1.26 1.26a2 2 0 0 1-2.83 0l-1.26-1.26a2 2 0 0 1 0-2.83l1.26-1.26a2 2 0 0 1 2.83 0zM12 3a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V4a1 1 0 0 1 1-1zm0 6.33a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V4a1 1 0 0 1 1-1zm0 6.33a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Chat on WhatsApp
+    `;
+    waButton.className = 'fixed bottom-6 right-6 rounded-full bg-accent p-3 hover:bg-accent/90 transition-colors shadow-lg shadow-slate-900/5 z-50';
+    waButton.ariaLabel = 'WhatsApp';
+    waButton.title = 'WhatsApp';
+    document.body.appendChild(waButton);
+
+    // Form submission handling
+    const bookingForm = document.getElementById('bookingForm');
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const fullName = bookingForm.querySelector('#fullName').value.trim();
+        const phone = bookingForm.querySelector('#phone').value.trim();
+        const service = bookingForm.querySelector('#service').value;
+        const preferredDate = bookingForm.querySelector('#preferredDate').value;
+        const preferredTime = bookingForm.querySelector('#preferredTime').value;
+        const message = bookingForm.querySelector('#message').value.trim();
+
+        // Build WhatsApp pre-filled text
+        const waText = `Hi Dr. Kairavi Patel's Clinic, I would like to book a physiotherapy session.\nName: ${fullName}\nPhone: ${phone}\nService: ${service}\nPreferred Date: ${preferredDate}\nPreferred Time: ${preferredTime}\nMessage: ${message || ''}`;
+
+        // Show inline confirmation
+        const confirmation = document.createElement('div');
+        confirmation.className = 'fixed top-20 left-1/2 -translate-x-1/2 bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 border border-slate-200/50 max-w-md z-50';
+        confirmation.innerHTML = `
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Booking Request Sent</h3>
+          <p class="text-slate-600 text-sm mb-4">We'll contact you shortly at <a href="${phone ? 'tel:' + phone : 'contact.html'}" class="text-primary hover:underline">${phone || 'phone'}</a>.</p>
+          <p class="text-slate-500 text-xs">Details submitted:\n• Service: ${service || 'Not specified'}\n• Date: ${preferredDate || 'Not specified'}\n• Time: ${preferredTime || 'Not specified'}</p>
+        `;
+        document.body.appendChild(confirmation);
+
+        // Auto-remove confirmation after 5 seconds
+        setTimeout(() => {
+          confirmation.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+          confirmation.style.opacity = '0';
+          confirmation.style.transform = 'translate(-50%, -20px) scale(0.95)';
+          setTimeout(() => confirmation.remove(), 300);
+        }, 5000);
+
+        // Open WhatsApp if phone exists
+        if (phone) {
+          window.open(waUrl + '?text=' + encodeURIComponent(waText), '_blank');
+        }
+      });
+    }
+  </script>
+
+  <!-- ========================== FOOTER ========================== -->
+  <footer class="bg-slate-900 text-slate-400 border-t border-slate-800/50">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid md:grid-cols-2 gap-8 md:gap-12 mb-10">
+        <div>
+          <h3 class="text-white font-semibold text-lg mb-4">Dr. Kairavi Patel's Physiotherapy Clinic</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Restore mobility, reclaim your life. Professional physiotherapy care tailored to your needs.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-slate-300 font-medium mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-slate-400 text-sm">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-6 md:grid-cols-4 text-slate-400 text-sm">
+        <div>
+          <p class="font-medium text-slate-100 mb-1">Address</p>
+          <p class="hover:text-primary transition-colors underline">5th floor, Natraj Complex, Nirmala Main Road, near Hanuman Madhi Chowk, Mangal Park, Nagrik Bank Society, Gulab Nagar, Rajkot, Gujarat 360007</p>
+        </div>
+        <div>
+          <p class="font-medium text-slate-100 mb-1">Phone</p>
+          <p class="hover:text-primary transition-colors underline">094286 07582</p>
+        </div>
+        <div>
+          <p class="font-medium text-slate-100 mb-1">Hours</p>
+          <p class="hover:text-primary transition-colors underline">Mon - Sat: By Appointment / Call for Hours</p>
+        </div>
+        <div>
+          <p class="font-medium text-slate-100 mb-1">Rating</p>
+          <p class="text-yellow-500/80">4.9 (97 reviews)</p>
+        </div>
+      </div>
+      <div class="mt-10 pt-8 border-t border-slate-800/30">
+        <p class="text-slate-500 text-xs copyright">© 2024 Dr. Kairavi Patel's Physiotherapy Clinic. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
